@@ -25,3 +25,16 @@ button:disabled { opacity: .6; }
 .note { color: #666; }
 @media (max-width: 500px) { .card { flex-direction: column; } }
 .star { color: #e0a800; }
+/* pink, purple and blue theme */
+body { background: linear-gradient(135deg, #fce7f3, #ede9fe, #dbeafe); min-height: 100vh; }
+.header h1 { color: #6d28d9; }
+.header h1::before { content: "📚 "; }
+.form h2::before { content: "✨ "; }
+.card h3::before { content: "📖 "; }
+.badge { background: #db2777; }
+.form, .card { border-color: #d8b4fe; }
+.card { border-left: 6px solid #a855f7; }
+input, select { border-color: #c4b5fd; }
+button { background: #7c3aed; }
+button.ghost { color: #2563eb; border-color: #2563eb; }
+button.danger { background: #be185d; }
